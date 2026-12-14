@@ -165,6 +165,17 @@ passes the same chunk-boundary cases, this is most likely a TB problem (monitor 
   byte gets duplicated and the last one silently dropped — this exact off-by-one has bitten both
   `udp_echo.sv` and an early draft of `icmp_responder.sv`.
 
+## Version control
+
+- Git repo, branch `main`, versions as tags (`v2.0` = first commit: sim passing, timing met, not
+  yet board-tested). Remote: private GitHub repo (URL to be added once created).
+- Commit after each verified change (sim passing / rebuild done), not mid-debug.
+- `.gitignore` keeps only sources: Vivado build folders (`.runs`, `.cache`, `.sim`, `.gen`, ...),
+  bitstreams (publish `.bit` as a GitHub Release instead), logs and `.claude/settings.local.json`
+  are excluded. The IP is kept as `clk_wiz_0.xci`; Vivado regenerates its output products.
+- `design/FPGA-Ethernet-RX-UDP-Streamer-Project-Nexys-A7-/` is the git history of the older
+  project's separate GitHub repo — ignored here, never add it to this repo.
+
 ## Status and next steps (as of 2026-12-14)
 
 **Done:** `tb_Chip_Top` 12/12 passing; `Chip_Top` synthesized + implemented with the `udp_rx`

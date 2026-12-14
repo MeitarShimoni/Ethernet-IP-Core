@@ -1,0 +1,8 @@
+# Normalize line endings: stored as LF in the repo, checked out natively
+* text=auto
+
+# Binary files -- never touch
+*.png    binary
+*.jpg    binary
+*.bit    binary
+*.dcp    binary

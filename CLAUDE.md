@@ -168,7 +168,8 @@ passes the same chunk-boundary cases, this is most likely a TB problem (monitor 
 ## Version control
 
 - Git repo, branch `main`, versions as tags (`v2.0` = first commit: sim passing, timing met, not
-  yet board-tested). Remote: private GitHub repo (URL to be added once created).
+  yet board-tested). Remote `origin`: private GitHub repo
+  https://github.com/MeitarShimoni/Ethernet-IP-Core (push tags with `--follow-tags`).
 - Commit after each verified change (sim passing / rebuild done), not mid-debug.
 - `.gitignore` keeps only sources: Vivado build folders (`.runs`, `.cache`, `.sim`, `.gen`, ...),
   bitstreams (publish `.bit` as a GitHub Release instead), logs and `.claude/settings.local.json`
